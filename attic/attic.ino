@@ -11,8 +11,9 @@
 #include "DHT.h"
 #define DHTTYPE DHT11   // DHT 11
 
-const char* ssid = "Kaywinnet";
-const char* password = "806194edb8";
+#include "secrets.h"   // WIFI_SSID / WIFI_PASS - not in git, see secrets.example.h
+const char* ssid = WIFI_SSID;
+const char* password = WIFI_PASS;
 const char* mqtt_server = "192.168.1.124";
 
 // Change the name assigned to the WiFiClient object to be unique.

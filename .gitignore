@@ -49,3 +49,6 @@ eagle.epf
 
 # file locks introduced since 7.x
 *.lck
+
+# Private WiFi credentials - do not publish
+**/secrets.h
