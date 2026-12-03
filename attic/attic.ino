@@ -8,7 +8,7 @@
 
 #include <ESP8266WiFi.h>
 #include <PubSubClient.h>
-#include "DHT.h"
+#include "DHT.h"        // Adafruit's DHT library
 #define DHTTYPE DHT11   // DHT 11
 
 #include "secrets.h"   // WIFI_SSID / WIFI_PASS - not in git, see secrets.example.h
